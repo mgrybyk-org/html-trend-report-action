@@ -1,5 +1,8 @@
 # html-trend-report-action
 
+> [!WARNING]
+> This action is deprecated. If you use it in an existing workflow, plan to migrate to a maintained alternative.
+
 Publish html trend reports per branch (type: `node24`)
 
 Implementation of Jenkins [Plot](https://plugins.jenkins.io/plot/) and [HTML Publisher](https://plugins.jenkins.io/htmlpublisher/).
